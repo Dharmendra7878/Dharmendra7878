@@ -292,13 +292,13 @@ def build_terminal():
     reveal_start = len(prompt_chars) * char_dur + 0.3
     sections = [
         ("----------------------------------------------------", "#30363d", 122),
-        ("Name:  Lohitha Damisetti",                           "#e6edf3", 140),
-        ("Role:  Full Stack Developer",                        "#00ffcc", 158),
-        ("Stack: React  Next.js  Node.js  TypeScript  Python", "#8b949e", 176),
-        ("AI  Open Source  Backend  Cloud",                    "#8b949e", 194),
-        ("GitHub:  120 repositories",                          "#8b949e", 212),
-        ("Stars:   450+",                                      "#febc2e", 230),
-        ("Focus:   Building modern web experiences",           "#39d353", 248),
+        ("Name:  Dharmendra Paroda",                           "#e6edf3", 140),
+        ("Role:  MERN Stack Developer & AI Research Associate","#00ffcc", 158),
+        ("Stack: React  Next.js  Node.js  MongoDB  Python",    "#8b949e", 176),
+        ("AI  LLM Research  n8n  Prompt Engineering",          "#8b949e", 194),
+        ("GitHub:  Dharmendra7878",                            "#8b949e", 212),
+        ("Focus:   Applied AI and scalable web automation",    "#39d353", 230),
+        ("Location: Rajasthan, India",                         "#8b949e", 248),
         ("----------------------------------------------------", "#30363d", 266),
     ]
 

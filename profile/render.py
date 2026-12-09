@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Lohitha Damisetti — GitHub profile README cards (v4).
+Dharmendra Paroda — GitHub profile README cards.
 
 Every card is a standalone animated SVG (CSS keyframes + SMIL, fonts embedded
 as subset WOFF data URIs) so it plays inside GitHub's <img> sandbox.
@@ -18,8 +18,8 @@ from fontTools import subset as ftsubset
 from fontTools.ttLib import TTFont
 from PIL import Image, ImageOps, ImageFilter
 
-USER = "lohithadamisetti123"
-NAME = "Lohitha Damisetti"
+USER = "Dharmendra7878"
+NAME = "Dharmendra Paroda"
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "cards"
 FONTS = ROOT / "fonts"
@@ -230,7 +230,7 @@ def load_avatar():
         print("  avatar: live")
         live = True
     except Exception as e:
-        im = Image.open(ROOT / "portrait_fallback.png").convert("RGB")
+        im = Image.open(ROOT / "portrait_fallback.jpg").convert("RGB")
         im = im.resize((im.width * 4, im.width * 4), Image.LANCZOS).filter(ImageFilter.SMOOTH_MORE)
         print(f"  avatar: fallback ({type(e).__name__})")
         live = False
@@ -329,7 +329,7 @@ def header(st):
         f'<circle cx="{sx:.0f}" cy="{sy:.0f}" r="12" stroke="{TANG}" stroke-width="3"/><circle cx="{sx:.0f}" cy="{sy:.0f}" r="4" fill="{TANG}" class="breathe"/></g>'
     )
     x0 = 610
-    roles = ["Full-stack & backend engineer", "Building AI-powered products", "Distributed systems nerd", "B.Tech Data Science, class of ’27"]
+    roles = ["MERN stack developer", "Applied AI researcher", "Automation associate", "Building AI-powered workflows"]
     TD, n = 14, len(roles)
     per = 100 / n
     typing, css_type = "", ""
@@ -348,7 +348,7 @@ def header(st):
     right = (f'<text x="{x0}" y="132" class="m rise" font-size="15" fill="{MUTE}">~/github <tspan fill="{SAGE}">$</tspan> whoami</text>'
              f'<text x="{x0 - 3}" y="212" class="b rise" font-weight="800" font-size="70" letter-spacing="-2.5" fill="{TEXT}" style="animation-delay:.15s">{NAME}</text>'
              + typing)
-    chips = [("pin", "Andhra Pradesh, India"), ("cap", "Aditya College of Engineering & Technology"), ("bolt", "Learning: System Design · LLMs · Kubernetes")]
+    chips = [("pin", "Rajasthan, India"), ("cap", "BCA (Hons.), MDSU Ajmer"), ("bolt", "Focus: AI · Machine Learning · n8n Automation")]
     y = 322
     for k, (ic, t) in enumerate(chips):
         if ic == "pin":
@@ -386,20 +386,20 @@ def about(avatar_src):
     W, H = 1280, 600
     msgs = [
         ("in", "Hey! Quick intro?"),
-        ("out", "Hi, I’m Lohitha — a full-stack & backend engineer."),
+        ("out", "Hi, I’m Dharmendra — a MERN Stack Developer and Applied AI Researcher."),
         ("in", "What do you build?"),
-        ("out", "Scalable APIs, distributed systems and AI-powered products."),
+        ("out", "AI-powered web apps, research workflows and automation systems."),
         ("in", "Tech you reach for?"),
-        ("out", "Java · Spring Boot · Node.js · Python · PostgreSQL · Kafka · Docker"),
+        ("out", "React · Next.js · Node.js · Express · MongoDB · Python · REST APIs"),
         ("in", "And right now?"),
-        ("out", "Learning system design, AWS, Kubernetes & LLM engineering. 40+ projects shipped this year."),
+        ("out", "Building with LLMs, n8n, prompt engineering and scalable MERN workflows."),
     ]
     D = 22
     body = card(W, H)
     body += (f'<path d="M1 77V19A18 18 0 0 1 19 1H{W - 19}A18 18 0 0 1 {W - 1} 19V77Z" fill="{BG2}"/><rect x="0" y="77" width="{W}" height="1" fill="{LINE}"/>'
              f'<clipPath id="av"><circle cx="58" cy="39" r="22"/></clipPath><image href="{avatar_src}" xlink:href="{avatar_src}" x="36" y="17" width="44" height="44" clip-path="url(#av)"/>'
              f'<circle cx="76" cy="56" r="6" fill="{SAGE}" stroke="{BG2}" stroke-width="3"/>'
-             f'<text x="96" y="36" class="b" font-weight="700" font-size="18" fill="{TEXT}">Lohitha Damisetti</text>'
+             f'<text x="96" y="36" class="b" font-weight="700" font-size="18" fill="{TEXT}">Dharmendra Paroda</text>'
              f'<text x="96" y="57" class="m" font-size="12" fill="{SAGE}">online · usually replies in a commit</text>'
              f'<text x="{W - 32}" y="45" text-anchor="end" class="m" font-size="12" fill="{DIM}">ABOUT ME</text>')
     css = ""
@@ -440,9 +440,9 @@ def about(avatar_src):
 
 # ─────────── 03 · TECH STACK on spinning 3D rings ───────────
 RINGS = [
-    ("LANGUAGES & FRONTEND", ["openjdk", "python", "javascript", "typescript", "go", "cplusplus", "solidity", "react", "nextdotjs", "vuedotjs", "tailwindcss", "vite"], 1),
-    ("BACKEND & DATA", ["nodedotjs", "express", "springboot", "fastapi", "postgresql", "mongodb", "mysql", "redis", "apachekafka", "rabbitmq", "apacheflink", "duckdb"], -1),
-    ("CLOUD · DEVOPS · AI · WEB3", ["docker", "kubernetes", "linux", "git", "githubactions", "electron", "bootstrap", "ollama", "googlegemini", "langchain", "ethereum", "chainlink"], 1),
+    ("LANGUAGES & FRONTEND", ["python", "javascript", "typescript", "react", "nextdotjs", "html5", "css", "tailwindcss", "bootstrap", "vite"], 1),
+    ("BACKEND & DATA", ["nodedotjs", "express", "mongodb", "mysql", "redis", "postgresql"], -1),
+    ("AI · AUTOMATION · DEVOPS", ["git", "githubactions", "googlegemini", "python", "docker"], 1),
 ]
 
 
@@ -833,9 +833,9 @@ def achievements(achs, sample):
 # ─────────── 10 · COMPETITIVE PROGRAMMING (coloured cards) ───────────
 def coding():
     W, H = 1280, 300
-    P = [("leetcode", "LeetCode", "480+", "problems solved", .48, TANG), ("codechef", "CodeChef", "500+", "problems solved", .5, BLUSH),
-         ("geeksforgeeks", "GeeksforGeeks", "200+", "problems solved", .2, SAGE), ("hackerrank", "HackerRank", "7", "badges · 20 stars", .7, BUTTER)]
-    body = card(W, H, "Competitive Programming", "1,180+ PROBLEMS SOLVED")
+    P = [("googlegemini", "AI & ML", "4+", "certifications", .48, TANG), ("nodedotjs", "MERN Stack", "3+", "years of study", .5, BLUSH),
+         ("python", "Automation", "n8n", "LLM workflows", .72, SAGE), ("git", "AI Training", "1+", "corporate program", .7, BUTTER)]
+    body = card(W, H, "Core Expertise", "AI · AUTOMATION · MERN")
     w = (W - 64 - 3 * 16) / 4
     for k, (slug, name, num, lab, fr, col) in enumerate(P):
         x = 32 + k * (w + 16)
@@ -858,10 +858,10 @@ def coding():
 
 # ─────────── 11 · PINNED-STYLE REPO CARDS (coloured) ───────────
 REPOS = [
-    ("PolicyGuard-AI", "AI-powered privacy-risk analyzer for Privacy Policies and T&Cs — desktop, web and mobile.", "JavaScript", "#f1e05a", ["react", "electron", "nodedotjs", "docker"], TANG),
-    ("multi-tenant-saas", "Production-ready SaaS with secure tenant isolation, granular RBAC and team management.", "TypeScript", "#3178c6", ["nodedotjs", "express", "postgresql", "docker"], BUTTER),
-    ("payment-gateway", "Hosted checkout, merchant dashboard, UPI and card payments with order management.", "Java", "#b07219", ["springboot", "react", "postgresql", "docker"], SAGE),
-    ("tech360-portal", "Unified hub: live contest tracker, DSA learning, resume builder and job drives.", "HTML", "#e34c26", ["html5", "css", "javascript", "bootstrap"], BLUSH),
+    ("AdvikJourney", "Travel, business and China study consultancy website with WhatsApp and lead capture.", "JavaScript", "#f1e05a", ["react", "nodedotjs", "mongodb"], TANG),
+    ("Kishangarh-Handmade", "Luxury handmade e-commerce with cart, accounts, coupons and payment gateways.", "TypeScript", "#3178c6", ["react", "nodedotjs", "mongodb"], BUTTER),
+    ("Japanese-Learning", "Interactive language platform with flashcards, quizzes and JLPT N5 modules.", "JavaScript", "#f1e05a", ["react", "mongodb", "javascript", "css"], SAGE),
+    ("AI-Automation", "LLM research and n8n autonomous workflows for operational task automation.", "Python", "#3572A5", ["python", "googlegemini", "nodedotjs"], BLUSH),
 ]
 
 
@@ -900,8 +900,7 @@ def repos():
 
 
 # ─────────── 12 · CONNECT buttons + footer ───────────
-LINKS = [("gmail", "Email"), ("linkedin", "LinkedIn"), ("github", "GitHub"), ("leetcode", "LeetCode"),
-         ("codechef", "CodeChef"), ("geeksforgeeks", "GFG"), ("hackerrank", "HackerRank")]
+LINKS = [("gmail", "Email"), ("linkedin", "LinkedIn"), ("github", "GitHub")]
 
 
 def connect():

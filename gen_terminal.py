@@ -6,13 +6,13 @@ Generates TWO SVG files, side-by-side in the README:
   terminal-card.svg  (840 × 875)
     • GitHub avatar converted to ASCII art
     • Each row sweeps left→right with white cursor block
-    • macOS chrome:  lohithadamisetti123@github: ~$ ./portrait.sh
-    • Footer:  lohithadamisetti123@github:~$ whoami  Lohitha Damisetti
+    • macOS chrome:  Dharmendra7878@github: ~$ ./portrait.sh
+    • Footer:  Dharmendra7878@github:~$ whoami  Dharmendra Paroda
 
   info-card.svg  (480 × 420)
     • neofetch-style info card, matching Avi's reference exactly
     • Staggered slide-up + fade-in per row
-    • macOS chrome:  lohithadamisetti123@github: ~$ neofetch
+    • macOS chrome:  Dharmendra7878@github: ~$ neofetch
     • Sections: identity header, About, Stack, Highlights
 
 Run:
@@ -25,9 +25,9 @@ from urllib.request import urlopen, Request
 from io import BytesIO
 
 # ─── CONFIG ──────────────────────────────────────────────────────────────────
-USERNAME     = "lohithadamisetti123"
-DISPLAY_NAME = "Lohitha Damisetti"
-ROLE         = "Full Stack Developer · AI Enthusiast"
+USERNAME     = "Dharmendra7878"
+DISPLAY_NAME = "Dharmendra Paroda"
+ROLE         = "MERN Stack Developer · Applied AI Researcher"
 
 # ─── HELPERS ─────────────────────────────────────────────────────────────────
 def xe(s): return _html.escape(str(s), quote=True)
@@ -167,10 +167,10 @@ INFO_ROWS = [
     {"type": "header"},
     # About section
     {"type": "section",  "label": "— About"},
-    {"type": "field",    "label": "Role",     "value": "Full Stack Developer"},
-    {"type": "field",    "label": "Focus",    "value": "AI-powered web applications"},
-    {"type": "field",    "label": "College",  "value": "B.Tech, Pragati Engg. College"},
-    {"type": "field",    "label": "LeetCode", "value": "400+ problems solved"},
+    {"type": "field",    "label": "Role",     "value": "MERN Stack Developer"},
+    {"type": "field",    "label": "Focus",    "value": "Applied AI and automation"},
+    {"type": "field",    "label": "Education","value": "BCA (Hons.), MDSU Ajmer"},
+    {"type": "field",    "label": "Location", "value": "Rajasthan, India"},
     # Stack section
     {"type": "section",  "label": "— Stack"},
     {"type": "field",    "label": "Frontend", "value": "React, Next.js, TypeScript"},
@@ -201,7 +201,7 @@ for row in INFO_ROWS:
     ks    = "0.2 0.8 0.2 1"    # easing
 
     if row["type"] == "header":
-        # "lohithadamisetti123@github" bold header + horizontal rule
+        # "Dharmendra7878@github" bold header + horizontal rule
         ulen = len(USERNAME)
         rule_x1 = 20 + (ulen + 1 + 6) * 8.2   # rough char width
         parts.append(
